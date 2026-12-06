@@ -26,7 +26,7 @@ I'm running this stack on a Ubuntu Server (24.04 LTS) Virtual Machine (8GB RAM, 
 I play media exclusively via the Plex App on a Nvidia Shield Pro that Direct Plays almost all types of formats. My Radarr/Sonarr quality profiles are tweaked in such a way that I only grab content that my setup can Direct Play. If your setup requires transcoding search for additional guides online on setting up Plex in Docker with hardware transcoding enabled, this setup does NOT support hardware transcoding as-is.
 
 # Stack
-- [Zurg](https://github.com/debridmediamanager/zurg-testing)
+- [Zurg](https://zurg.debridmediamanager.com/)
 - [Rclone](https://github.com/rclone/rclone)
 - [RDTClient](https://github.com/rogerfar/rdt-client)
 - [Overseerr](https://overseerr.dev/)
